@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StateSync | Workspace</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="brand">
+                <div class="brand-icon">S</div>
+                <div>
+                    <h1>StateSync</h1>
+                    <p>Websites That Resume Themselves</p>
+                </div>
+            </div>
+
+            <div class="header-tag">
+                Smart Workspace
+            </div>
+        </div>
+    </header>
+
+    <main class="workspace">
+
+        <section class="welcome-section">
+            <div>
+                <p class="welcome-label">YOUR PERSONAL WORKSPACE</p>
+                <h2>Welcome to StateSync!</h2>
+                <p>Continue your work exactly where you left off.</p>
+            </div>
+        </section>
+
+        <!-- Account Section -->
+        <section class="editor account-card" id="accountSection">
+
+            <div class="section-heading">
+                <div class="section-icon">👤</div>
+                <div>
+                    <h2>Account</h2>
+                    <p>Access your workspace across devices.</p>
+                </div>
+            </div>
+
+            <label for="email">Email Address</label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                autocomplete="off"
+            >
+
+            <label for="password">Password</label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                autocomplete="new-password"
+            >
+
+            <div class="account-buttons">
+                <button type="button" id="registerButton">
+                    Create Account
+                </button>
+
+                <button type="button" id="loginButton" class="secondary-button">
+                    Sign In
+                </button>
+
+                <button type="button" id="logoutButton" class="logout-button">
+                    Logout
+                </button>
+            </div>
+
+            <p id="authMessage" class="message"></p>
+
+        </section>
+
+
+        <!-- Conflict Section -->
+        <section class="editor conflict-card" id="conflictSection" hidden>
+
+            <div class="section-heading">
+                <div class="section-icon">⚠️</div>
+                <div>
+                    <h2>Workspace Conflict Detected!</h2>
+                    <p>Your workspace was modified on another device.</p>
+                </div>
+            </div>
+
+            <h3>Your Local Version</h3>
+            <div id="localVersion" class="version-box"></div>
+
+            <h3>Cloud Version</h3>
+            <div id="cloudVersion" class="version-box"></div>
+
+            <div class="account-buttons">
+                <button id="keepLocalButton">
+                    Keep My Version
+                </button>
+
+                <button id="keepCloudButton" class="secondary-button">
+                    Keep Cloud Version
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- Workspace Heading -->
+        <section class="top-section">
+
+            <div>
+                <p class="welcome-label">WORKSPACE OVERVIEW</p>
+                <h2>My Workspace</h2>
+                <p>Organize your ideas, notes and project progress.</p>
+            </div>
+
+            <div id="syncStatus" class="sync-badge">
+                Connecting...
+            </div>
+
+        </section>
+
+
+        <!-- Workspace Editor -->
+        <section class="editor workspace-card">
+
+            <div class="section-heading">
+                <div class="section-icon">✏️</div>
+                <div>
+                    <h2>Workspace Editor</h2>
+                    <p>Your work is automatically saved.</p>
+                </div>
+            </div>
+
+            <label for="workspaceName">Workspace Name</label>
+
+            <input
+                type="text"
+                id="workspaceName"
+                placeholder="Enter workspace name"
+            >
+
+            <label for="workspaceNotes">My Notes</label>
+
+            <textarea
+                id="workspaceNotes"
+                placeholder="Write your unfinished work here..."
+            ></textarea>
+
+            <label for="workflowStage">Workflow Stage</label>
+
+            <select id="workflowStage">
+                <option value="Planning">Planning</option>
+                <option value="Designing">Designing</option>
+                <option value="Development">Development</option>
+                <option value="Testing">Testing</option>
+                <option value="Completed">Completed</option>
+            </select>
+
+            <label>Select Components</label>
+
+            <div class="components">
+
+                <label>
+                    <input type="checkbox" value="Chart">
+                    Chart
+                </label>
+
+                <label>
+                    <input type="checkbox" value="Table">
+                    Table
+                </label>
+
+                <label>
+                    <input type="checkbox" value="Text">
+                    Text
+                </label>
+
+                <label>
+                    <input type="checkbox" value="Image">
+                    Image
+                </label>
+
+            </div>
+
+            <button id="saveButton" class="save-button">
+                Save Workspace
+            </button>
+
+            <p id="saveMessage" class="message"></p>
+
+        </section>
+
+        <footer>
+            <p>Made by StateSync | Your work, always in sync.</p>
+        </footer>
+
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
